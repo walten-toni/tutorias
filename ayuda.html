@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centro de Ayuda - Sistema de Tutorías UTFV</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> 
+</head>
+<body>
+    <header class="navbar sticky">
+        <div class="container">
+            <div class="navbar-brand">
+                <i class="fas fa-graduation-cap"></i>
+                Sistema de Tutorías
+                <span class="navbar-brand-suffix">UTFV</span>
+            </div>
+            <nav class="navbar-menu">
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="servicios.html"><i class="fas fa-cogs"></i> Servicios</a></li>
+                    <li><a href="tutorias.html"><i class="fas fa-chalkboard-teacher"></i> Tutorías</a></li>
+                    <li><a href="mapa.html"><i class="fas fa-map-marker-alt"></i> Mapa</a></li>
+                    <li><a href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a></li>
+                    <li><a href="#" class="active"><i class="fas fa-question-circle"></i> Ayuda</a></li>
+                    
+                    <li class="icon-slot"><a href="#"><i class="fas fa-bell"></i></a></li>
+                    <li class="icon-slot"><a href="#"><i class="fas fa-user"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="help-center-section">
+            <div class="container">
+                
+                <div class="help-hero">
+                    <div class="help-icon-wrapper">
+                        <i class="fas fa-question-circle large-icon-help"></i>
+                    </div>
+                    <h2 class="main-title">Centro de Ayuda</h2>
+                    <p class="main-subtitle">Encuentra respuestas a las preguntas más frecuentes sobre el Sistema de Tutorías UTFV</p>
+                </div>
+                
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">
+                        <i class="fas fa-list"></i> Todas
+                    </button>
+                    <button class="filter-btn" data-filter="general">
+                        <i class="fas fa-info-circle"></i> General
+                    </button>
+                    <button class="filter-btn" data-filter="tutorias">
+                        <i class="fas fa-chalkboard-teacher"></i> Tutorías
+                    </button>
+                    <button class="filter-btn" data-filter="servicios">
+                        <i class="fas fa-cogs"></i> Servicios
+                    </button>
+                    <button class="filter-btn" data-filter="chat">
+                        <i class="fas fa-comments"></i> Charlar
+                    </button>
+                    <button class="filter-btn" data-filter="calendario">
+                        <i class="fas fa-calendar-alt"></i> Calendario
+                    </button>
+                    <button class="filter-btn" data-filter="mapa">
+                        <i class="fas fa-map-marker-alt"></i> Mapa
+                    </button>
+                    <button class="filter-btn" data-filter="tecnico">
+                        <i class="fas fa-desktop"></i> Técnico
+                    </button>
+                </div>
+
+                <div class="faq-accordion">
+                    <div class="accordion-item" data-category="general all">
+                        <button class="accordion-header">
+                            ¿Qué es el Sistema de Tutorías UTFV?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Es una plataforma integral diseñada para conectar a los alumnos con tutores especializados, proporcionando seguimiento académico personalizado, apoyo psicológico y herramientas para mejorar el rendimiento estudiantil.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item" data-category="general all">
+                        <button class="accordion-header">
+                            ¿Cómo puedo registrarme en el sistema?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>El registro se realiza automáticamente al inicio de cada ciclo escolar. Si eres alumno o tutor, utiliza tus credenciales institucionales para iniciar sesión. Si tienes problemas, contacta a soporte técnico.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" data-category="tutorias all">
+                        <button class="accordion-header">
+                            ¿Cómo solicitar una tutoría?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Desde el módulo "Tutorías", puedes buscar tutores por área de conocimiento. Selecciona el tutor deseado y haz clic en "Solicitar Cita". El tutor recibirá la solicitud para confirmarla.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" data-category="tutorias all">
+                        <button class="accordion-header">
+                            ¿Puedo cambiar de tutor?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Sí. Si la relación con tu tutor actual no está funcionando, puedes solicitar un cambio a través de la sección de Ayuda. Un coordinador evaluará tu solicitud y te asignará uno nuevo.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" data-category="servicios all">
+                        <button class="accordion-header">
+                            ¿Qué servicios ofrece el sistema?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>El sistema ofrece: seguimiento académico, canalización psicológica, solicitud de justificantes, subida de calificaciones (solo tutores) y publicación de avisos y material de apoyo.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item" data-category="servicios all">
+                        <button class="accordion-header">
+                            ¿Cómo solicito un justificante de inasistencia?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>En el módulo "Servicios", busca la opción "Justificantes". Llena el formulario con la razón, fechas y adjunta la evidencia (certificado médico, etc.). El sistema notificará a control escolar.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item" data-category="chat all">
+                        <button class="accordion-header">
+                            ¿Cómo funciona el sistema de chat?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>El chat es un sistema de mensajería instantánea que permite la comunicación directa entre tutor y alumno. Puedes acceder a él desde el icono de chat en la parte superior del menú o desde el perfil de tu tutor.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item" data-category="calendario all">
+                        <button class="accordion-header">
+                            ¿Cómo uso el calendario?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>El calendario muestra tus citas de tutoría confirmadas, así como fechas importantes (exámenes, entregas). Puedes sincronizarlo con tu calendario personal (Google Calendar, Outlook) usando la opción de exportación.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item" data-category="mapa all">
+                        <button class="accordion-header">
+                            ¿Para qué sirve el mapa del campus?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>El mapa interactivo te permite ubicar los diferentes edificios, laboratorios y aulas del campus. Al hacer clic en un edificio, puedes ver qué carreras y servicios se encuentran ahí.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item" data-category="tecnico all">
+                        <button class="accordion-header">
+                            Olvidé mi contraseña, ¿qué hago?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Utiliza la opción "Olvidé mi contraseña" en la página de inicio de sesión. Si eres alumno o profesor, tu contraseña es gestionada por el área de Servicios Escolares.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item" data-category="tecnico all">
+                        <button class="accordion-header">
+                            El sistema no carga correctamente, ¿qué debo hacer?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Intenta borrar la caché de tu navegador o usar otro navegador (Chrome, Firefox). Si el problema persiste, contacta al soporte técnico a través del botón inferior.</p>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+                <div class="support-banner">
+                    <h2>¿No encontraste lo que buscabas?</h2>
+                    <p>Nuestro equipo de soporte está listo para ayudarle con cualquier pregunta o problema.</p>
+                    <a href="contacto.html" class="btn btn-support">Contactar Soporte</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> contacto@utfv.edu.mx</li>
+                        <li><i class="fas fa-phone-alt"></i> +52 (123) 456-7890</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Valle de Santiago, Guanajuato</li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Enlaces rápidos</h4>
+                    <ul>
+                        <li><a href="#">Acerca de UTFV</a></li>
+                        <li><a href="#">Programas Académicos</a></li>
+                        <li><a href="#">Calendario Escolar</a></li>
+                        <li><a href="#">Biblioteca Digital</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <p class="schedule">Horario de atención: Lunes a Viernes<br>07:00 – 21:00 hrs</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Universidad Tecnológica del Valle de Santiago. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/ayuda.js"></script>
+</body>
+</html>

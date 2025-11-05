@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Sistema de Tutorías UTFV</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> 
+</head>
+<body>
+    <header class="navbar sticky">
+        <div class="container">
+            <div class="navbar-brand">
+                <i class="fas fa-graduation-cap"></i>
+                Sistema de Tutorías
+                <span class="navbar-brand-suffix">UTFV</span>
+            </div>
+            <nav class="navbar-menu">
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="servicios.html"><i class="fas fa-cogs"></i> Servicios</a></li>
+                    <li><a href="tutorias.html"><i class="fas fa-chalkboard-teacher"></i> Tutorías</a></li>
+                    <li><a href="mapa.html"><i class="fas fa-map-marker-alt"></i> Mapa</a></li>
+                    <li><a href="contacto.html" class="active"><i class="fas fa-envelope"></i> Contacto</a></li>
+                    <li><a href="ayuda.html"><i class="fas fa-question-circle"></i> Ayuda</a></li>
+                    
+                    <li class="icon-slot"><a href="#"><i class="fas fa-bell"></i></a></li>
+                    <li class="icon-slot"><a href="#"><i class="fas fa-user"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="contact-section">
+            <div class="container">
+                <h2 class="section-title">Contáctanos</h2>
+                <p class="section-subtitle">¿Tienes alguna pregunta o necesitas ayuda? Estamos aquí para apoyarte.</p>
+                
+                <div class="contact-content-grid">
+                    
+                    <div class="contact-form-card">
+                        <h3>Envíanos un mensaje</h3>
+                        <form action="#" method="POST" class="contact-form">
+                            
+                            <div class="form-group">
+                                <label for="name">Nombre completo</label>
+                                <input type="text" id="name" name="name" placeholder="Juan Pérez" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Correo electrónico</label>
+                                <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Asunto</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Selecciona un asunto</option>
+                                    <option value="tutoria">Solicitud de Tutoría</option>
+                                    <option value="reporte">Reporte de Falla</option>
+                                    <option value="consulta">Consulta General</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Mensaje</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block-submit">
+                                <i class="fas fa-paper-plane"></i> Enviar solicitud
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="contact-info-panel">
+                        
+                        <div class="info-box primary-bg-panel">
+                            <h3>Información de contacto</h3>
+                            
+                            <div class="info-detail">
+                                <i class="fas fa-envelope info-icon"></i>
+                                <div>
+                                    <h4>Correo electrónico</h4>
+                                    <p>contacto@utfv.edu.mx</p>
+                                    <p>tutorias@utfv.edu.mx</p>
+                                </div>
+                            </div>
+
+                            <div class="info-detail">
+                                <i class="fas fa-phone-alt info-icon"></i>
+                                <div>
+                                    <h4>Teléfono</h4>
+                                    <p>+52 (123) 456-7890</p>
+                                    <p>+52 (123) 456-7891</p>
+                                </div>
+                            </div>
+
+                            <div class="info-detail">
+                                <i class="fas fa-map-marker-alt info-icon"></i>
+                                <div>
+                                    <h4>Ubicación</h4>
+                                    <p>Carretera Valle-Huánimaro Km. 1.2</p>
+                                    <p>Valle de Santiago, Guanajuato</p>
+                                    <p>CP 38400</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="info-box secondary-bg-panel">
+                            <h3>Horario de atención</h3>
+                            <div class="schedule-detail">
+                                <span>Lunes - Viernes</span>
+                                <span>07:00 - 21:00 horas</span>
+                            </div>
+                            <div class="schedule-detail">
+                                <span>Sábados</span>
+                                <span>08:00 - 14:00 horas</span>
+                            </div>
+                            <div class="schedule-detail closed">
+                                <span>Domingos</span>
+                                <span>Cerrado</span>
+                            </div>
+                        </div>
+                        
+                        <div class="info-box tertiary-bg-panel">
+                            <h3>Respuesta rápida</h3>
+                            <p>Nos esforzamos por responder todas las consultas en un plazo de 24 a 48 horas.</p>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> contacto@utfv.edu.mx</li>
+                        <li><i class="fas fa-phone-alt"></i> +52 (123) 456-7890</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Valle de Santiago, Guanajuato</li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Enlaces rápidos</h4>
+                    <ul>
+                        <li><a href="#">Acerca de UTFV</a></li>
+                        <li><a href="#">Programas Académicos</a></li>
+                        <li><a href="#">Calendario Escolar</a></li>
+                        <li><a href="#">Biblioteca Digital</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <p class="schedule">Horario de atención: Lunes a Viernes<br>07:00 – 21:00 hrs</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Universidad Tecnológica del Valle de Santiago. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
